@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-01T09:18:25.369Z",
+  "updated": "2026-12-01T10:00:51.928Z",
   "launcher": {
     "version": "1.0.0",
     "installer": "",
@@ -11,7 +11,7 @@
     "studioSha1": ""
   },
   "modpack": {
-    "version": "1.0.6"
+    "version": "1.0.7"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1078,18 +1078,6 @@
       "sha1": "2ef16775194636ec2b901bbfbe80097cc2031e08",
       "size": 4402468,
       "name": "everdream-joaillerie-1.2.0.jar",
-      "added": "2026-12-01",
-      "reused": false,
-      "enabled": true,
-      "optional": false
-    },
-    {
-      "path": "mods/everdream-journal-1.21.1-1.0.0.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/b050fc25-mods-everdream-journal-1.21.1-1.0.0.jar",
-      "asset": "b050fc25-mods-everdream-journal-1.21.1-1.0.0.jar",
-      "sha1": "b050fc25ec3cab7c3d09f9faf60833306d00bdcb",
-      "size": 620627,
-      "name": "everdream-journal-1.21.1-1.0.0.jar",
       "added": "2026-12-01",
       "reused": false,
       "enabled": true,
