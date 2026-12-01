@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-01T06:05:51.148Z",
+  "updated": "2026-12-01T06:22:00.265Z",
   "launcher": {
     "version": "1.0.0",
     "installer": "",
@@ -11,7 +11,7 @@
     "studioSha1": ""
   },
   "modpack": {
-    "version": "1.0.2"
+    "version": "1.0.3"
   },
   "server": {
     "name": "EVERDREAM",
@@ -916,18 +916,6 @@
       "optional": false
     },
     {
-      "path": "mods/embeddium-1.0.15+mc1.21.1.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/56063839-mods-embeddium-1.0.15%2Bmc1.21.1.jar",
-      "asset": "56063839-mods-embeddium-1.0.15+mc1.21.1.jar",
-      "sha1": "56063839172a000d079272794bad366f2ad4cbbd",
-      "size": 1048745,
-      "name": "embeddium-1.0.15+mc1.21.1.jar",
-      "added": "2026-12-01",
-      "reused": false,
-      "enabled": true,
-      "optional": false
-    },
-    {
       "path": "mods/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
       "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/1228c759-mods-emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
       "asset": "1228c759-mods-emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
@@ -1326,6 +1314,18 @@
       "sha1": "d0b9a0bdcf1ca993df47818076aeaa53aa19b878",
       "size": 141569,
       "name": "improved-village-placement-1.2.0-neoforge-21.1.jar",
+      "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/1bd129cf-mods-iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
+      "asset": "1bd129cf-mods-iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
+      "size": 2540723,
+      "name": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
       "added": "2026-12-01",
       "reused": false,
       "enabled": true,
@@ -1848,18 +1848,6 @@
       "optional": false
     },
     {
-      "path": "mods/neoculus-mc1.21.1-1.8.7.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/561550dd-mods-neoculus-mc1.21.1-1.8.7.jar",
-      "asset": "561550dd-mods-neoculus-mc1.21.1-1.8.7.jar",
-      "sha1": "561550dd5a4ca05bb31b90e50bc7194c263065ff",
-      "size": 2799219,
-      "name": "neoculus-mc1.21.1-1.8.7.jar",
-      "added": "2026-12-01",
-      "reused": false,
-      "enabled": true,
-      "optional": false
-    },
-    {
       "path": "mods/neoforge-runiclib-1.21.1-5.0.7.jar",
       "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/f0422c70-mods-neoforge-runiclib-1.21.1-5.0.7.jar",
       "asset": "f0422c70-mods-neoforge-runiclib-1.21.1-5.0.7.jar",
@@ -2226,6 +2214,18 @@
       "sha1": "bfcb12d13465caf6743f200fbd755b72705011e4",
       "size": 1356389,
       "name": "sliceanddice-4.3.4-neoforge.jar",
+      "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/1757289b-mods-sodium-neoforge-0.8.13%2Bmc1.21.1.jar",
+      "asset": "1757289b-mods-sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693",
+      "size": 1292934,
+      "name": "sodium-neoforge-0.8.13+mc1.21.1.jar",
       "added": "2026-12-01",
       "reused": false,
       "enabled": true,
