@@ -1,0 +1,191 @@
+{
+  "schema": 2,
+  "updated": "2026-12-01T05:11:31.810Z",
+  "launcher": {
+    "version": "1.0.0",
+    "installer": "",
+    "notes": ""
+  },
+  "modpack": {
+    "version": "1.0.1"
+  },
+  "server": {
+    "name": "EVERDREAM",
+    "address": "91.197.6.242:24061",
+    "motd": "Serveur RP"
+  },
+  "minecraft": {
+    "version": "1.21.1",
+    "loader": "neoforge",
+    "loaderVersion": "21.1.268"
+  },
+  "java": {
+    "defaultRamMb": 6144,
+    "recommendedText": "Mémoire donnée à Minecraft. Conseillé : 6 Go minimum."
+  },
+  "maintenance": {
+    "enabled": false,
+    "message": ""
+  },
+  "links": {
+    "discord": "",
+    "site": ""
+  },
+  "theme": {
+    "logo": "",
+    "background": "",
+    "music": "",
+    "icon": "",
+    "accent": "#ffd98a",
+    "text": "#f2ecff",
+    "muted": "#b9acd6",
+    "panel": "#18164e",
+    "panelOpacity": 0.8,
+    "line": "#c4aaff",
+    "heroAlign": "center",
+    "logoSize": 62,
+    "stars": true,
+    "meteors": true
+  },
+  "home": {
+    "sections": [
+      {
+        "id": "hero",
+        "visible": true
+      },
+      {
+        "id": "why",
+        "visible": true
+      },
+      {
+        "id": "news",
+        "visible": true
+      },
+      {
+        "id": "gallery",
+        "visible": true
+      },
+      {
+        "id": "join",
+        "visible": true
+      }
+    ],
+    "nav": {
+      "hero": "Accueil",
+      "why": "Pourquoi nous ?",
+      "news": "Actualités",
+      "gallery": "Galerie",
+      "join": "Rejoindre"
+    },
+    "tagline": "Un monde à vivre, une histoire à écrire.",
+    "scrollHint": "Découvre EVERDREAM",
+    "whyTitle": "Pourquoi EVERDREAM ?",
+    "why": [
+      {
+        "icon": "lune",
+        "image": "",
+        "title": "Un vrai monde RP",
+        "text": "Incarne le personnage de ton choix : son histoire, son métier, ses amis… et ses secrets."
+      },
+      {
+        "icon": "groupe",
+        "image": "",
+        "title": "Une communauté soudée",
+        "text": "Des joueurs qui jouent le jeu et un staff à l'écoute, pour un RP sérieux mais toujours fun."
+      },
+      {
+        "icon": "calendrier",
+        "image": "",
+        "title": "Des événements",
+        "text": "Fêtes, intrigues, marchés, soirées spéciales : il se passe toujours quelque chose à EVERDREAM."
+      },
+      {
+        "icon": "parchemin",
+        "image": "",
+        "title": "Ton histoire compte",
+        "text": "Tes choix laissent une trace dans le monde et dans la vie des autres personnages."
+      },
+      {
+        "icon": "eclair",
+        "image": "",
+        "title": "Prêt en un clic",
+        "text": "Le launcher installe tout seul NeoForge et les mods. Tu cliques sur JOUER, c'est tout."
+      },
+      {
+        "icon": "etoile",
+        "image": "",
+        "title": "Toujours plus de nouveautés",
+        "text": "Le serveur évolue avec sa communauté : nouveaux lieux, nouveaux mods, nouvelles idées."
+      }
+    ],
+    "newsTitle": "Actualités",
+    "galleryTitle": "Galerie",
+    "joinTitle": "Comment rejoindre ?",
+    "steps": [
+      {
+        "title": "Clique sur JOUER",
+        "text": "Le launcher installe tout seul NeoForge, les mods et le serveur. Rien à configurer."
+      },
+      {
+        "title": "Choisis « EVERDREAM »",
+        "text": "Le launcher officiel de Minecraft s'ouvre sur le profil EVERDREAM : clique sur Jouer."
+      },
+      {
+        "title": "Entre dans le monde",
+        "text": "Le serveur est déjà dans ta liste Multijoueur. Pas d'adresse à taper : un clic et tu y es !"
+      }
+    ],
+    "ctaTitle": "Rejoins la communauté",
+    "ctaText": "Pose tes questions, trouve ton groupe et prépare ton personnage avant d'entrer en jeu.",
+    "discordLabel": "Rejoindre le Discord",
+    "siteLabel": "Voir le site",
+    "credits": "Fond : image choisie par Pasky · Police : Minecraft Font (Idrees Hassan, licence OFL) · Musique : Pasky\nLe jeu s'ouvre avec le launcher officiel de Minecraft (Mojang Studios). Ce launcher n'est pas affilié à Mojang.",
+    "playLabel": "JOUER"
+  },
+  "settingsPage": {
+    "folders": [
+      {
+        "name": "Shaders",
+        "path": "shaderpacks",
+        "text": "Dépose tes fichiers .zip de shaders dans ce dossier.",
+        "icon": "etoile",
+        "image": ""
+      },
+      {
+        "name": "Packs de textures",
+        "path": "resourcepacks",
+        "text": "Tes packs de ressources.",
+        "icon": "parchemin",
+        "image": ""
+      },
+      {
+        "name": "Mods",
+        "path": "mods",
+        "text": "Les mods installés par le launcher.",
+        "icon": "epee",
+        "image": ""
+      },
+      {
+        "name": "Captures d'écran",
+        "path": "screenshots",
+        "text": "Tes captures d'écran Minecraft.",
+        "icon": "lune",
+        "image": ""
+      }
+    ],
+    "shadersTitle": "Shaders : comment faire",
+    "shadersGuide": "1. Télécharge un shader compatible avec NeoForge 1.21.1 (par exemple Complementary Shaders, BSL ou Sildur's).\n2. Clique sur « Ouvrir » dans « Shaders » ci-dessus.\n3. Glisse le fichier .zip du shader dedans.\n4. Lance Minecraft, puis Options > Options vidéo > Shaders, et choisis ton shader.\nIl faut aussi le mod Iris (ou Oculus) dans le modpack."
+  },
+  "news": [],
+  "gallery": [],
+  "files": [
+    {
+      "path": "mods/EVERDREAM.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/c7271bda-mods-EVERDREAM.jar",
+      "asset": "c7271bda-mods-EVERDREAM.jar",
+      "sha1": "c7271bda848d1a67a449581cd121ed70a5821732",
+      "size": 3458604,
+      "name": "EVERDREAM.jar"
+    }
+  ]
+}
