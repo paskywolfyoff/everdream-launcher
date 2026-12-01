@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-01T09:15:12.156Z",
+  "updated": "2026-12-01T09:18:25.369Z",
   "launcher": {
     "version": "1.0.0",
     "installer": "",
@@ -11,7 +11,7 @@
     "studioSha1": ""
   },
   "modpack": {
-    "version": "1.0.5"
+    "version": "1.0.6"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1085,9 +1085,9 @@
     },
     {
       "path": "mods/everdream-journal-1.21.1-1.0.0.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/68b64f01-mods-everdream-journal-1.21.1-1.0.0.jar",
-      "asset": "68b64f01-mods-everdream-journal-1.21.1-1.0.0.jar",
-      "sha1": "68b64f01792f3c008167dabb7fb6f1ed11c1931f",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/b050fc25-mods-everdream-journal-1.21.1-1.0.0.jar",
+      "asset": "b050fc25-mods-everdream-journal-1.21.1-1.0.0.jar",
+      "sha1": "b050fc25ec3cab7c3d09f9faf60833306d00bdcb",
       "size": 620627,
       "name": "everdream-journal-1.21.1-1.0.0.jar",
       "added": "2026-12-01",
