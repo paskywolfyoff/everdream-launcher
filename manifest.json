@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-01T06:03:46.101Z",
+  "updated": "2026-12-01T06:05:51.148Z",
   "launcher": {
     "version": "1.0.0",
     "installer": "",
@@ -39,7 +39,7 @@
     "logo": "",
     "background": "",
     "music": "",
-    "icon": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1796103200137-3d1946d1.jpg",
+    "icon": "",
     "accent": "#ffd98a",
     "text": "#f2ecff",
     "muted": "#b9acd6",
