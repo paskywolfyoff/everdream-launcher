@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-01T06:23:23.538Z",
+  "updated": "2026-12-01T07:17:19.346Z",
   "launcher": {
     "version": "1.0.0",
     "installer": "",
@@ -11,7 +11,7 @@
     "studioSha1": ""
   },
   "modpack": {
-    "version": "1.0.3"
+    "version": "1.0.4"
   },
   "server": {
     "name": "EVERDREAM",
@@ -982,6 +982,18 @@
       "sha1": "0ee19acd03b6f03b568b2682b7e662bfd8af73ef",
       "size": 746263,
       "name": "EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar",
+      "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/everdream-owofix-1.0.0.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/e0780616-mods-everdream-owofix-1.0.0.jar",
+      "asset": "e0780616-mods-everdream-owofix-1.0.0.jar",
+      "sha1": "e07806162273976cb40faab383046593c06c6442",
+      "size": 3484,
+      "name": "everdream-owofix-1.0.0.jar",
       "added": "2026-12-01",
       "reused": false,
       "enabled": true,
