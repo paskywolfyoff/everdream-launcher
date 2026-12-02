@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-02T01:48:49.140Z",
+  "updated": "2026-12-02T01:50:24.536Z",
   "launcher": {
     "version": "1.0.0",
     "installer": "",
@@ -32,7 +32,7 @@
     "message": ""
   },
   "links": {
-    "discord": "",
+    "discord": "https://discord.gg/Z4B68JYfFn",
     "site": ""
   },
   "theme": {
