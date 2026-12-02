@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-02T11:43:18.224Z",
+  "updated": "2026-12-02T13:15:31.226Z",
   "launcher": {
     "version": "1.0.0",
     "installer": "",
@@ -11,7 +11,7 @@
     "studioSha1": ""
   },
   "modpack": {
-    "version": "1.0.12"
+    "version": "1.0.13"
   },
   "server": {
     "name": "EVERDREAM",
@@ -2267,18 +2267,6 @@
       "size": 410396,
       "name": "pooltable-1.4.1-everdream.jar",
       "added": "2026-12-01",
-      "reused": false,
-      "enabled": true,
-      "optional": false
-    },
-    {
-      "path": "mods/punchy-moves-1.0.9b-neoforge-1.21.1.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/1e938b17-mods-punchy-moves-1.0.9b-neoforge-1.21.1.jar",
-      "asset": "1e938b17-mods-punchy-moves-1.0.9b-neoforge-1.21.1.jar",
-      "sha1": "1e938b17657839a3d87044860bbe432c98f90141",
-      "size": 1283504,
-      "name": "punchy-moves-1.0.9b-neoforge-1.21.1.jar",
-      "added": "2026-12-02",
       "reused": false,
       "enabled": true,
       "optional": false
