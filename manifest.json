@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-02T01:51:00.264Z",
+  "updated": "2026-12-02T09:20:46.594Z",
   "launcher": {
     "version": "1.0.0",
     "installer": "",
@@ -11,7 +11,7 @@
     "studioSha1": ""
   },
   "modpack": {
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1133,11 +1133,15 @@
     },
     {
       "path": "mods/EVERDREAM.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/c7271bda-mods-EVERDREAM.jar",
-      "asset": "c7271bda-mods-EVERDREAM.jar",
-      "sha1": "c7271bda848d1a67a449581cd121ed70a5821732",
-      "size": 3458604,
-      "name": "EVERDREAM.jar"
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/e5b02bc9-mods-EVERDREAM.jar",
+      "asset": "e5b02bc9-mods-EVERDREAM.jar",
+      "sha1": "e5b02bc9d2eaf0c65e434c50625d633d28cebee2",
+      "size": 3555645,
+      "name": "EVERDREAM.jar",
+      "added": "2026-12-02",
+      "reused": false,
+      "enabled": true,
+      "optional": false
     },
     {
       "path": "mods/faewulf_lib-neoforge-1.21.1-1.4.0.jar",
