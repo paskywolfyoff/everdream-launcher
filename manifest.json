@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-01T10:00:51.928Z",
+  "updated": "2026-12-02T01:35:53.394Z",
   "launcher": {
     "version": "1.0.0",
     "installer": "",
@@ -87,37 +87,37 @@
     "why": [
       {
         "icon": "lune",
-        "image": "",
+        "image": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1796175316694-fd8e1624.jpg",
         "title": "Un vrai monde RP",
         "text": "Incarne le personnage de ton choix : son histoire, son métier, ses amis… et ses secrets."
       },
       {
         "icon": "groupe",
-        "image": "",
+        "image": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1796175323026-13195e26.jpg",
         "title": "Une communauté soudée",
         "text": "Des joueurs qui jouent le jeu et un staff à l'écoute, pour un RP sérieux mais toujours fun."
       },
       {
         "icon": "calendrier",
-        "image": "",
+        "image": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1796175331657-cad0decf.jpg",
         "title": "Des événements",
         "text": "Fêtes, intrigues, marchés, soirées spéciales : il se passe toujours quelque chose à EVERDREAM."
       },
       {
         "icon": "parchemin",
-        "image": "",
+        "image": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1796175336548-39c67fa5.jpg",
         "title": "Ton histoire compte",
         "text": "Tes choix laissent une trace dans le monde et dans la vie des autres personnages."
       },
       {
         "icon": "eclair",
-        "image": "",
+        "image": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1796175342218-6eca5e6e.jpg",
         "title": "Prêt en un clic",
         "text": "Le launcher installe tout seul NeoForge et les mods. Tu cliques sur JOUER, c'est tout."
       },
       {
         "icon": "etoile",
-        "image": "",
+        "image": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1796175348708-cd9b46b1.jpg",
         "title": "Toujours plus de nouveautés",
         "text": "Le serveur évolue avec sa communauté : nouveaux lieux, nouveaux mods, nouvelles idées."
       }
