@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-02T09:20:46.594Z",
+  "updated": "2026-12-02T10:52:00.115Z",
   "launcher": {
     "version": "1.0.0",
     "installer": "",
@@ -11,7 +11,7 @@
     "studioSha1": ""
   },
   "modpack": {
-    "version": "1.0.8"
+    "version": "1.0.9"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1180,6 +1180,30 @@
       "optional": false
     },
     {
+      "path": "mods/fantasy-weapons-1.0-1.21.1-neoforge.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/67b91bf5-mods-fantasy-weapons-1.0-1.21.1-neoforge.jar",
+      "asset": "67b91bf5-mods-fantasy-weapons-1.0-1.21.1-neoforge.jar",
+      "sha1": "67b91bf5a235611ea10c81d348f7bbc7c7a125d9",
+      "size": 241315,
+      "name": "fantasy-weapons-1.0-1.21.1-neoforge.jar",
+      "added": "2026-12-02",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/fantasyfauna-1.21.1-0.5.2BETA.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/cd2cae44-mods-fantasyfauna-1.21.1-0.5.2BETA.jar",
+      "asset": "cd2cae44-mods-fantasyfauna-1.21.1-0.5.2BETA.jar",
+      "sha1": "cd2cae44c9af26da718185b11a72123c7ed04035",
+      "size": 243883,
+      "name": "fantasyfauna-1.21.1-0.5.2BETA.jar",
+      "added": "2026-12-02",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
       "path": "mods/farmers_sandwiches-0.1.2-neoforge-1.21.1.jar",
       "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/a85db844-mods-farmers_sandwiches-0.1.2-neoforge-1.21.1.jar",
       "asset": "a85db844-mods-farmers_sandwiches-0.1.2-neoforge-1.21.1.jar",
@@ -1559,6 +1583,18 @@
       "size": 22730,
       "name": "Ksyxis-1.4.4.jar",
       "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/legendary_monsters-2.2.4 MC 1.21.1.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/85778d7f-mods-legendary_monsters-2.2.4.MC.1.21.1.jar",
+      "asset": "85778d7f-mods-legendary_monsters-2.2.4.MC.1.21.1.jar",
+      "sha1": "85778d7f4b7c1546279be9374be3b71b47e2c47d",
+      "size": 44757511,
+      "name": "legendary_monsters-2.2.4 MC 1.21.1.jar",
+      "added": "2026-12-02",
       "reused": false,
       "enabled": true,
       "optional": false
@@ -1996,6 +2032,18 @@
       "optional": false
     },
     {
+      "path": "mods/mowziesmobs-1.21.1-1.8.2 (2).jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/d64475cd-mods-mowziesmobs-1.21.1-1.8.2.2.jar",
+      "asset": "d64475cd-mods-mowziesmobs-1.21.1-1.8.2.2.jar",
+      "sha1": "d64475cd77444b056ece6472c79d40293dc63c6c",
+      "size": 36042925,
+      "name": "mowziesmobs-1.21.1-1.8.2 (2).jar",
+      "added": "2026-12-02",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
       "path": "mods/mru-1.0.40+1.21.1-neoforge.jar",
       "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/0991e3c5-mods-mru-1.0.40%2B1.21.1-neoforge.jar",
       "asset": "0991e3c5-mods-mru-1.0.40+1.21.1-neoforge.jar",
@@ -2087,6 +2135,18 @@
       "size": 117108,
       "name": "oceansdelight-neoforge-1.0.4-1.21.1.jar",
       "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/Oh-The-Biomes-Weve-Gone-NeoForge-2.6.4.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/c234c80c-mods-Oh-The-Biomes-Weve-Gone-NeoForge-2.6.4.jar",
+      "asset": "c234c80c-mods-Oh-The-Biomes-Weve-Gone-NeoForge-2.6.4.jar",
+      "sha1": "c234c80c67b9451ac3808cd3677377a9950eef77",
+      "size": 20512921,
+      "name": "Oh-The-Biomes-Weve-Gone-NeoForge-2.6.4.jar",
+      "added": "2026-12-02",
       "reused": false,
       "enabled": true,
       "optional": false
@@ -2267,6 +2327,18 @@
       "size": 484332,
       "name": "resourcefullib-neoforge-1.21-3.0.12.jar",
       "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/Ribbits-1.21.1-NeoForge-4.1.6.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/22dfd6a5-mods-Ribbits-1.21.1-NeoForge-4.1.6.jar",
+      "asset": "22dfd6a5-mods-Ribbits-1.21.1-NeoForge-4.1.6.jar",
+      "sha1": "22dfd6a52d31bcab58b93c2d4a637ae1b2a01895",
+      "size": 2215572,
+      "name": "Ribbits-1.21.1-NeoForge-4.1.6.jar",
+      "added": "2026-12-02",
       "reused": false,
       "enabled": true,
       "optional": false
@@ -2483,6 +2555,18 @@
       "size": 1131419,
       "name": "StorageDrawers-neoforge-1.21.1-13.11.4.jar",
       "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/Structory_1.21.x_v1.3.6.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/a86a17dc-mods-Structory_1.21.x_v1.3.6.jar",
+      "asset": "a86a17dc-mods-Structory_1.21.x_v1.3.6.jar",
+      "sha1": "a86a17dcbe098405a114713f98c146728b07d722",
+      "size": 1261836,
+      "name": "Structory_1.21.x_v1.3.6.jar",
+      "added": "2026-12-02",
       "reused": false,
       "enabled": true,
       "optional": false
