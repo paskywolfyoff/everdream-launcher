@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-02T10:52:00.115Z",
+  "updated": "2026-12-02T10:57:21.129Z",
   "launcher": {
     "version": "1.0.0",
     "installer": "",
@@ -11,7 +11,7 @@
     "studioSha1": ""
   },
   "modpack": {
-    "version": "1.0.9"
+    "version": "1.0.10"
   },
   "server": {
     "name": "EVERDREAM",
@@ -887,6 +887,18 @@
       "size": 2020019,
       "name": "Decorativewoodenlattices 1.21.1 - v1.3 - NeoForge.jar",
       "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/4357b4d1-mods-DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+      "asset": "4357b4d1-mods-DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+      "sha1": "4357b4d19fab818780c94f0e43dad1cc931634b2",
+      "size": 28289212,
+      "name": "DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+      "added": "2026-12-02",
       "reused": false,
       "enabled": true,
       "optional": false
@@ -2243,6 +2255,18 @@
       "size": 410396,
       "name": "pooltable-1.4.1-everdream.jar",
       "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/punchy-moves-1.0.9b-neoforge-1.21.1.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/1e938b17-mods-punchy-moves-1.0.9b-neoforge-1.21.1.jar",
+      "asset": "1e938b17-mods-punchy-moves-1.0.9b-neoforge-1.21.1.jar",
+      "sha1": "1e938b17657839a3d87044860bbe432c98f90141",
+      "size": 1283504,
+      "name": "punchy-moves-1.0.9b-neoforge-1.21.1.jar",
+      "added": "2026-12-02",
       "reused": false,
       "enabled": true,
       "optional": false
