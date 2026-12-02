@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-02T10:57:21.129Z",
+  "updated": "2026-12-02T11:14:19.429Z",
   "launcher": {
     "version": "1.0.0",
     "installer": "",
@@ -11,7 +11,7 @@
     "studioSha1": ""
   },
   "modpack": {
-    "version": "1.0.10"
+    "version": "1.0.11"
   },
   "server": {
     "name": "EVERDREAM",
@@ -551,6 +551,18 @@
       "size": 1266042,
       "name": "cookingforblockheads-neoforge-1.21.1-21.1.24.jar",
       "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/Corgilib-NeoForge-1.21.1-5.0.0.2.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/a72aff17-mods-Corgilib-NeoForge-1.21.1-5.0.0.2.jar",
+      "asset": "a72aff17-mods-Corgilib-NeoForge-1.21.1-5.0.0.2.jar",
+      "sha1": "a72aff17cf0474238017bec0cac0805712819f05",
+      "size": 351524,
+      "name": "Corgilib-NeoForge-1.21.1-5.0.0.2.jar",
+      "added": "2026-12-02",
       "reused": false,
       "enabled": true,
       "optional": false
@@ -2164,6 +2176,18 @@
       "optional": false
     },
     {
+      "path": "mods/Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.5.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/19e8cf3c-mods-Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.5.jar",
+      "asset": "19e8cf3c-mods-Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.5.jar",
+      "sha1": "19e8cf3c1bd7abbcbb9f6e5152e2824723fa25ce",
+      "size": 173921,
+      "name": "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.5.jar",
+      "added": "2026-12-02",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
       "path": "mods/owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar",
       "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/48dda11a-mods-owo-lib-neoforge-0.12.15.5-beta.1%2B1.21.jar",
       "asset": "48dda11a-mods-owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar",
@@ -2644,6 +2668,18 @@
       "optional": false
     },
     {
+      "path": "mods/TerraBlender-neoforge-1.21.1-4.1.0.0.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/0234d9fe-mods-TerraBlender-neoforge-1.21.1-4.1.0.0.jar",
+      "asset": "0234d9fe-mods-TerraBlender-neoforge-1.21.1-4.1.0.0.jar",
+      "sha1": "0234d9fe0840826e6edc63d16572f09c82d91464",
+      "size": 114727,
+      "name": "TerraBlender-neoforge-1.21.1-4.1.0.0.jar",
+      "added": "2026-12-02",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
       "path": "mods/unusual_furniture-1.1.2c-neoforge-1.21.1.jar",
       "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/38120154-mods-unusual_furniture-1.1.2c-neoforge-1.21.1.jar",
       "asset": "38120154-mods-unusual_furniture-1.1.2c-neoforge-1.21.1.jar",
@@ -2771,6 +2807,18 @@
       "size": 1118651,
       "name": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
       "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/YungsApi-1.21.1-NeoForge-5.1.5.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/707d9f9f-mods-YungsApi-1.21.1-NeoForge-5.1.5.jar",
+      "asset": "707d9f9f-mods-YungsApi-1.21.1-NeoForge-5.1.5.jar",
+      "sha1": "707d9f9f7e1571bce42a3fe365374f18d4228de9",
+      "size": 385307,
+      "name": "YungsApi-1.21.1-NeoForge-5.1.5.jar",
+      "added": "2026-12-02",
       "reused": false,
       "enabled": true,
       "optional": false
