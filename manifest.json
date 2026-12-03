@@ -1,14 +1,16 @@
 {
   "schema": 2,
-  "updated": "2026-12-03T13:30:08.177Z",
+  "updated": "2026-12-03T13:42:41.107Z",
   "launcher": {
-    "version": "1.0.0",
-    "installer": "",
-    "sha1": "",
+    "version": "1.4.0",
+    "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.0/EVERDREAM-Launcher-Setup-1.4.0.exe",
+    "sha1": "b890da0aa906a79b2f4d4799303c3207f12eb7e5",
     "notes": "",
-    "studioVersion": "",
-    "studioInstaller": "",
-    "studioSha1": ""
+    "studioVersion": "1.4.0",
+    "studioInstaller": "prive",
+    "studioSha1": "7df78b079d36f5eeb3bdb989a529260e19d194ab",
+    "studioAssetId": 827372300,
+    "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
     "version": "1.0.17"
