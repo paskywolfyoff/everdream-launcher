@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-03T12:21:36.826Z",
+  "updated": "2026-12-03T13:23:57.953Z",
   "launcher": {
     "version": "1.0.0",
     "installer": "",
@@ -11,7 +11,7 @@
     "studioSha1": ""
   },
   "modpack": {
-    "version": "1.0.16"
+    "version": "1.0.17"
   },
   "server": {
     "name": "EVERDREAM",
@@ -899,6 +899,18 @@
       "size": 2020019,
       "name": "Decorativewoodenlattices 1.21.1 - v1.3 - NeoForge.jar",
       "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/dreamshift-chill-1.1.0.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/7b3ad640-mods-dreamshift-chill-1.1.0.jar",
+      "asset": "7b3ad640-mods-dreamshift-chill-1.1.0.jar",
+      "sha1": "7b3ad640e569d7748cc0f18df0ac4dc61b43fc60",
+      "size": 56931381,
+      "name": "dreamshift-chill-1.1.0.jar",
+      "added": "2026-12-03",
       "reused": false,
       "enabled": true,
       "optional": false
