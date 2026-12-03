@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-03T12:05:14.557Z",
+  "updated": "2026-12-03T12:21:36.826Z",
   "launcher": {
     "version": "1.0.0",
     "installer": "",
@@ -11,7 +11,7 @@
     "studioSha1": ""
   },
   "modpack": {
-    "version": "1.0.15"
+    "version": "1.0.16"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1108,6 +1108,18 @@
       "optional": false
     },
     {
+      "path": "mods/faerithia-1.0.0.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/f55b719c-mods-faerithia-1.0.0.jar",
+      "asset": "f55b719c-mods-faerithia-1.0.0.jar",
+      "sha1": "f55b719ccd59aa7b423635686c4646fabc2d00df",
+      "size": 11927329,
+      "name": "faerithia-1.0.0.jar",
+      "added": "2026-12-03",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
       "path": "mods/faewulf_lib-neoforge-1.21.1-1.4.0.jar",
       "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/0636e056-mods-faewulf_lib-neoforge-1.21.1-1.4.0.jar",
       "asset": "0636e056-mods-faewulf_lib-neoforge-1.21.1-1.4.0.jar",
@@ -1643,6 +1655,18 @@
       "size": 822642,
       "name": "Luminous Monsters V1.2.8 - NeoForge 1.21.1.jar",
       "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/magic_vibe_decorations-4.0.0-neoforge-1.21.1.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/40c9dedd-mods-magic_vibe_decorations-4.0.0-neoforge-1.21.1.jar",
+      "asset": "40c9dedd-mods-magic_vibe_decorations-4.0.0-neoforge-1.21.1.jar",
+      "sha1": "40c9deddfef9cbb46715d238766c980c0f8eaa05",
+      "size": 1233398,
+      "name": "magic_vibe_decorations-4.0.0-neoforge-1.21.1.jar",
+      "added": "2026-12-03",
       "reused": false,
       "enabled": true,
       "optional": false
