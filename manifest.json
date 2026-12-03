@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-02T13:15:31.226Z",
+  "updated": "2026-12-03T11:54:54.623Z",
   "launcher": {
     "version": "1.0.0",
     "installer": "",
@@ -11,7 +11,7 @@
     "studioSha1": ""
   },
   "modpack": {
-    "version": "1.0.13"
+    "version": "1.0.14"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1036,36 +1036,12 @@
       "optional": false
     },
     {
-      "path": "mods/everdream-club-1.21.1-1.14.6.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/1b33c91f-mods-everdream-club-1.21.1-1.14.6.jar",
-      "asset": "1b33c91f-mods-everdream-club-1.21.1-1.14.6.jar",
-      "sha1": "1b33c91fd0ad686cd757b9f99bf7612fe0608b15",
-      "size": 635962,
-      "name": "everdream-club-1.21.1-1.14.6.jar",
-      "added": "2026-12-01",
-      "reused": false,
-      "enabled": true,
-      "optional": false
-    },
-    {
       "path": "mods/everdream-djset-1.21.1-2.14.2.jar",
       "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/74748f6e-mods-everdream-djset-1.21.1-2.14.2.jar",
       "asset": "74748f6e-mods-everdream-djset-1.21.1-2.14.2.jar",
       "sha1": "74748f6e1949ce5c6ae84eddb61262859295be63",
       "size": 770760,
       "name": "everdream-djset-1.21.1-2.14.2.jar",
-      "added": "2026-12-01",
-      "reused": false,
-      "enabled": true,
-      "optional": false
-    },
-    {
-      "path": "mods/everdream-economie-1.5.6.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/ed679137-mods-everdream-economie-1.5.6.jar",
-      "asset": "ed679137-mods-everdream-economie-1.5.6.jar",
-      "sha1": "ed6791370b6e9460d6b91da20f2bbbed4ef12d9d",
-      "size": 1388996,
-      "name": "everdream-economie-1.5.6.jar",
       "added": "2026-12-01",
       "reused": false,
       "enabled": true,
@@ -1084,48 +1060,12 @@
       "optional": false
     },
     {
-      "path": "mods/everdream-joaillerie-1.2.0.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/2ef16775-mods-everdream-joaillerie-1.2.0.jar",
-      "asset": "2ef16775-mods-everdream-joaillerie-1.2.0.jar",
-      "sha1": "2ef16775194636ec2b901bbfbe80097cc2031e08",
-      "size": 4402468,
-      "name": "everdream-joaillerie-1.2.0.jar",
-      "added": "2026-12-01",
-      "reused": false,
-      "enabled": true,
-      "optional": false
-    },
-    {
       "path": "mods/everdream-mobilite-1.21.1-0.5.0.jar",
       "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/ea590360-mods-everdream-mobilite-1.21.1-0.5.0.jar",
       "asset": "ea590360-mods-everdream-mobilite-1.21.1-0.5.0.jar",
       "sha1": "ea5903602d8987a947197481472506285bbcb3a0",
       "size": 3706477,
       "name": "everdream-mobilite-1.21.1-0.5.0.jar",
-      "added": "2026-12-01",
-      "reused": false,
-      "enabled": true,
-      "optional": false
-    },
-    {
-      "path": "mods/everdream-neige-1.21.1-1.0.5.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/6af10813-mods-everdream-neige-1.21.1-1.0.5.jar",
-      "asset": "6af10813-mods-everdream-neige-1.21.1-1.0.5.jar",
-      "sha1": "6af10813e1682b513c41e254275c6a869f53319c",
-      "size": 78637,
-      "name": "everdream-neige-1.21.1-1.0.5.jar",
-      "added": "2026-12-01",
-      "reused": false,
-      "enabled": true,
-      "optional": false
-    },
-    {
-      "path": "mods/everdream-objets-1.7.9.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/3ff14374-mods-everdream-objets-1.7.9.jar",
-      "asset": "3ff14374-mods-everdream-objets-1.7.9.jar",
-      "sha1": "3ff1437478aee8093bd792542b4101ce0c3fd2c0",
-      "size": 6522159,
-      "name": "everdream-objets-1.7.9.jar",
       "added": "2026-12-01",
       "reused": false,
       "enabled": true,
@@ -1139,18 +1079,6 @@
       "size": 3484,
       "name": "everdream-owofix-1.0.0.jar",
       "added": "2026-12-01",
-      "reused": false,
-      "enabled": true,
-      "optional": false
-    },
-    {
-      "path": "mods/EVERDREAM.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/e5b02bc9-mods-EVERDREAM.jar",
-      "asset": "e5b02bc9-mods-EVERDREAM.jar",
-      "sha1": "e5b02bc9d2eaf0c65e434c50625d633d28cebee2",
-      "size": 3555645,
-      "name": "EVERDREAM.jar",
-      "added": "2026-12-02",
       "reused": false,
       "enabled": true,
       "optional": false
@@ -1834,18 +1762,6 @@
       "sha1": "1f8b59e31f889f53b6296b42ee09d447e7e56620",
       "size": 572870,
       "name": "mcw-trapdoors-1.1.5-mc1.21.1neoforge.jar",
-      "added": "2026-12-01",
-      "reused": false,
-      "enabled": true,
-      "optional": false
-    },
-    {
-      "path": "mods/minevegas-casino-neoforge-1.21.1-1.0.4-everdream.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/b48a9a40-mods-minevegas-casino-neoforge-1.21.1-1.0.4-everdream.jar",
-      "asset": "b48a9a40-mods-minevegas-casino-neoforge-1.21.1-1.0.4-everdream.jar",
-      "sha1": "b48a9a406075e4980cb4cb18ca54077b8861dcbd",
-      "size": 26456458,
-      "name": "minevegas-casino-neoforge-1.21.1-1.0.4-everdream.jar",
       "added": "2026-12-01",
       "reused": false,
       "enabled": true,
