@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-03T13:42:57.577Z",
+  "updated": "2026-12-04T04:10:32.078Z",
   "launcher": {
     "version": "1.4.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.0/EVERDREAM-Launcher-Setup-1.4.0.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.17"
+    "version": "1.0.18"
   },
   "server": {
     "name": "EVERDREAM",
@@ -2173,6 +2173,18 @@
       "size": 46623,
       "name": "packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
       "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/Patchouli-1.21.1-92-NEOFORGE.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/97ae4209-mods-Patchouli-1.21.1-92-NEOFORGE.jar",
+      "asset": "97ae4209-mods-Patchouli-1.21.1-92-NEOFORGE.jar",
+      "sha1": "97ae42096ee4a0a242cd8468dde293017f3cc39c",
+      "size": 646486,
+      "name": "Patchouli-1.21.1-92-NEOFORGE.jar",
+      "added": "2026-12-04",
       "reused": false,
       "enabled": true,
       "optional": false
