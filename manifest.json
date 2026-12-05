@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-05T12:23:42.143Z",
+  "updated": "2026-12-05T16:03:45.051Z",
   "launcher": {
     "version": "1.4.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.0/EVERDREAM-Launcher-Setup-1.4.0.exe",
@@ -191,7 +191,12 @@
       "image": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1796450255730-a75c0bb4.png"
     }
   ],
-  "gallery": [],
+  "gallery": [
+    {
+      "url": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1796481345447-a75c0bb4.png",
+      "caption": ""
+    }
+  ],
   "files": [
     {
       "path": "mods/[1.21.1] SecurityCraft v1.10.2.1.jar",
