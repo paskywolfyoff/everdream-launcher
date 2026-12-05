@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-05T05:42:29.256Z",
+  "updated": "2026-12-05T05:56:29.318Z",
   "launcher": {
     "version": "1.4.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.0/EVERDREAM-Launcher-Setup-1.4.0.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.19"
+    "version": "1.0.20"
   },
   "server": {
     "name": "EVERDREAM",
@@ -416,18 +416,6 @@
       "sha1": "59031eca1da5acfd902211972f7bd638f1702276",
       "size": 9603951,
       "name": "bf_blockpack-neoforge-1.21.1-1.1.2.jar",
-      "added": "2026-12-01",
-      "reused": false,
-      "enabled": true,
-      "optional": false
-    },
-    {
-      "path": "mods/bricabrac-1.0.0.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/ca92d6dc-mods-bricabrac-1.0.0.jar",
-      "asset": "ca92d6dc-mods-bricabrac-1.0.0.jar",
-      "sha1": "ca92d6dca33baf8eb53424dbd2015fdbf3bbad2f",
-      "size": 3943000,
-      "name": "bricabrac-1.0.0.jar",
       "added": "2026-12-01",
       "reused": false,
       "enabled": true,
