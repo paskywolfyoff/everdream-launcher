@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-05T05:41:22.027Z",
+  "updated": "2026-12-05T05:42:29.256Z",
   "launcher": {
     "version": "1.4.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.0/EVERDREAM-Launcher-Setup-1.4.0.exe",
@@ -182,7 +182,15 @@
     "shadersTitle": "Shaders : comment faire",
     "shadersGuide": "1. Télécharge un shader compatible avec NeoForge 1.21.1 (par exemple Complementary Shaders, BSL ou Sildur's).\n2. Clique sur « Ouvrir » dans « Shaders » ci-dessus.\n3. Glisse le fichier .zip du shader dedans.\n4. Lance Minecraft, puis Options > Options vidéo > Shaders, et choisis ton shader.\nIl faut aussi le mod Iris (ou Oculus) dans le modpack."
   },
-  "news": [],
+  "news": [
+    {
+      "id": "n1796449346852",
+      "title": "Ouverture du serveur !",
+      "text": "Ça y est, le grand jour est arrivé : EVERDREAM ouvre officiellement ses portes aujourd'hui ! 🌙✨\n\nAprès des semaines de préparation, le serveur est enfin prêt à vous accueillir. Tout est déjà installé et à jour, tu n'as rien d'autre à faire.\n\nLe serveur va continuer d'évoluer grâce à VOUS : vos idées et vos retours comptent. Passe sur le Discord pour proposer, signaler un souci ou simplement trouver ta team.\n\nMerci à tous ceux qui nous ont suivis jusqu'ici ❤️\nOn se retrouve en jeu. Bienvenue sur EVERDREAM !",
+      "date": "2026-12-05",
+      "image": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1796449200118-a75c0bb4.png"
+    }
+  ],
   "gallery": [],
   "files": [
     {
