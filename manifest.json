@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-05T12:04:01.795Z",
+  "updated": "2026-12-05T12:23:42.143Z",
   "launcher": {
     "version": "1.4.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.0/EVERDREAM-Launcher-Setup-1.4.0.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.21"
+    "version": "1.0.22"
   },
   "server": {
     "name": "EVERDREAM",
@@ -897,18 +897,6 @@
       "size": 2020019,
       "name": "Decorativewoodenlattices 1.21.1 - v1.3 - NeoForge.jar",
       "added": "2026-12-01",
-      "reused": false,
-      "enabled": true,
-      "optional": false
-    },
-    {
-      "path": "mods/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/2975f421-mods-DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
-      "asset": "2975f421-mods-DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
-      "sha1": "2975f421a148cc2bee70db15ca97ed2bbde07126",
-      "size": 31246038,
-      "name": "DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
-      "added": "2026-12-05",
       "reused": false,
       "enabled": true,
       "optional": false
