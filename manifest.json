@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-05T05:56:29.318Z",
+  "updated": "2026-12-05T05:57:41.429Z",
   "launcher": {
     "version": "1.4.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.0/EVERDREAM-Launcher-Setup-1.4.0.exe",
@@ -188,7 +188,7 @@
       "title": "Ouverture du serveur !",
       "text": "Ça y est, le grand jour est arrivé : EVERDREAM ouvre officiellement ses portes aujourd'hui ! 🌙✨\n\nAprès des semaines de préparation, le serveur est enfin prêt à vous accueillir. Tout est déjà installé et à jour, tu n'as rien d'autre à faire.\n\nLe serveur va continuer d'évoluer grâce à VOUS : vos idées et vos retours comptent. Passe sur le Discord pour proposer, signaler un souci ou simplement trouver ta team.\n\nMerci à tous ceux qui nous ont suivis jusqu'ici ❤️\nOn se retrouve en jeu. Bienvenue sur EVERDREAM !",
       "date": "2026-12-05",
-      "image": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1796449200118-a75c0bb4.png"
+      "image": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1796450255730-a75c0bb4.png"
     }
   ],
   "gallery": [],
