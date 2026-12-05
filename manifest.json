@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-04T04:12:38.069Z",
+  "updated": "2026-12-05T05:37:51.669Z",
   "launcher": {
     "version": "1.4.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.0/EVERDREAM-Launcher-Setup-1.4.0.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.18"
+    "version": "1.0.19"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1081,18 +1081,6 @@
       "size": 6842631,
       "name": "everdream-intro-1.3.0.jar",
       "added": "2026-12-03",
-      "reused": false,
-      "enabled": true,
-      "optional": false
-    },
-    {
-      "path": "mods/everdream-mobilite-1.21.1-0.5.0.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/ea590360-mods-everdream-mobilite-1.21.1-0.5.0.jar",
-      "asset": "ea590360-mods-everdream-mobilite-1.21.1-0.5.0.jar",
-      "sha1": "ea5903602d8987a947197481472506285bbcb3a0",
-      "size": 3706477,
-      "name": "everdream-mobilite-1.21.1-0.5.0.jar",
-      "added": "2026-12-01",
       "reused": false,
       "enabled": true,
       "optional": false
@@ -2244,18 +2232,6 @@
       "sha1": "16133bc3b19bb69aeb0c686e70c24bf066788efe",
       "size": 173707,
       "name": "playingcards-2.0.1-neoforge.jar",
-      "added": "2026-12-01",
-      "reused": false,
-      "enabled": true,
-      "optional": false
-    },
-    {
-      "path": "mods/pooltable-1.4.1-everdream.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/a70c7b42-mods-pooltable-1.4.1-everdream.jar",
-      "asset": "a70c7b42-mods-pooltable-1.4.1-everdream.jar",
-      "sha1": "a70c7b423dc9215b5cb4491f165484427f451877",
-      "size": 410396,
-      "name": "pooltable-1.4.1-everdream.jar",
       "added": "2026-12-01",
       "reused": false,
       "enabled": true,
