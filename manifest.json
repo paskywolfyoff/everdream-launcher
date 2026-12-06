@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-05T16:03:45.051Z",
+  "updated": "2026-12-06T05:03:41.329Z",
   "launcher": {
     "version": "1.4.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.0/EVERDREAM-Launcher-Setup-1.4.0.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.22"
+    "version": "1.0.23"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1279,6 +1279,18 @@
       "optional": false
     },
     {
+      "path": "mods/forgematica-0.4.3+mc1.21.1.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/d27eec1a-mods-forgematica-0.4.3%2Bmc1.21.1.jar",
+      "asset": "d27eec1a-mods-forgematica-0.4.3+mc1.21.1.jar",
+      "sha1": "d27eec1a3b72520ec096a2c0e35adce65031d36e",
+      "size": 1646167,
+      "name": "forgematica-0.4.3+mc1.21.1.jar",
+      "added": "2026-12-06",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
       "path": "mods/FramedBlocks-10.6.2.jar",
       "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/c86d546e-mods-FramedBlocks-10.6.2.jar",
       "asset": "c86d546e-mods-FramedBlocks-10.6.2.jar",
@@ -1658,6 +1670,18 @@
       "size": 822642,
       "name": "Luminous Monsters V1.2.8 - NeoForge 1.21.1.jar",
       "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/mafglib-0.4.3+mc1.21.1.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/9f62df83-mods-mafglib-0.4.3%2Bmc1.21.1.jar",
+      "asset": "9f62df83-mods-mafglib-0.4.3+mc1.21.1.jar",
+      "sha1": "9f62df832b1d5c9fe1aead873bd65cb8defacac7",
+      "size": 1314767,
+      "name": "mafglib-0.4.3+mc1.21.1.jar",
+      "added": "2026-12-06",
       "reused": false,
       "enabled": true,
       "optional": false
