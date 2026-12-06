@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-06T10:33:52.383Z",
+  "updated": "2026-12-06T13:31:25.053Z",
   "launcher": {
     "version": "1.3.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.3.0/EVERDREAM-Launcher-Setup-1.3.0.exe",
@@ -194,7 +194,11 @@
   "gallery": [
     {
       "url": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1796481345447-a75c0bb4.png",
-      "caption": ""
+      "caption": "BIENVENUE sur EVERDREAM !"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1796563842904-e35f5e50.png",
+      "caption": "Les Dormeurs de Pierre."
     }
   ],
   "files": [
