@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-06T13:31:25.053Z",
+  "updated": "2026-12-06T13:38:48.592Z",
   "launcher": {
     "version": "1.3.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.3.0/EVERDREAM-Launcher-Setup-1.3.0.exe",
@@ -142,7 +142,7 @@
       }
     ],
     "ctaTitle": "Rejoins la communauté",
-    "ctaText": "Pose tes questions, trouve ton groupe et prépare ton personnage avant d'entrer en jeu.",
+    "ctaText": "Pose tes questions et trouve ton groupe avant d'entrer en jeu.",
     "discordLabel": "Rejoindre le Discord",
     "siteLabel": "Voir le site",
     "credits": "Fond : image choisie par Pasky · Police : Minecraft Font (Idrees Hassan, licence OFL) · Musique : \"Far lands - Steelman\" (Youtube)\nLe jeu s'ouvre avec le launcher officiel de Minecraft (Mojang Studios). Ce launcher n'est pas affilié à Mojang.",
