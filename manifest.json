@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-06T13:38:48.592Z",
+  "updated": "2026-12-06T13:50:16.802Z",
   "launcher": {
     "version": "1.3.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.3.0/EVERDREAM-Launcher-Setup-1.3.0.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.24"
+    "version": "1.0.25"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1103,12 +1103,12 @@
       "optional": false
     },
     {
-      "path": "mods/everdream-things-2.3.0.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/c5c2b27f-mods-everdream-things-2.3.0.jar",
-      "asset": "c5c2b27f-mods-everdream-things-2.3.0.jar",
-      "sha1": "c5c2b27fc2f19135ff16b7761cbdea8e110f8207",
-      "size": 319005,
-      "name": "everdream-things-2.3.0.jar",
+      "path": "mods/everdream-things-2.3.1.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/f003dd62-mods-everdream-things-2.3.1.jar",
+      "asset": "f003dd62-mods-everdream-things-2.3.1.jar",
+      "sha1": "f003dd625035796320fa76d6fefd7138ec15bf5f",
+      "size": 319947,
+      "name": "everdream-things-2.3.1.jar",
       "added": "2026-12-06",
       "reused": false,
       "enabled": true,
