@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-07T07:36:06.236Z",
+  "updated": "2026-12-08T11:25:28.195Z",
   "launcher": {
     "version": "1.3.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.3.0/EVERDREAM-Launcher-Setup-1.3.0.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.25"
+    "version": "1.0.26"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1091,13 +1091,13 @@
       "optional": false
     },
     {
-      "path": "mods/everdream-intro-1.3.0.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/a8731999-mods-everdream-intro-1.3.0.jar",
-      "asset": "a8731999-mods-everdream-intro-1.3.0.jar",
-      "sha1": "a8731999d9ce81fbf18cb759fe7585ed67ac31e1",
-      "size": 6842631,
-      "name": "everdream-intro-1.3.0.jar",
-      "added": "2026-12-03",
+      "path": "mods/everdream-intro-1.3.1.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/506dae34-mods-everdream-intro-1.3.1.jar",
+      "asset": "506dae34-mods-everdream-intro-1.3.1.jar",
+      "sha1": "506dae34db583d072e6c16349e823e6b0d2de847",
+      "size": 6841952,
+      "name": "everdream-intro-1.3.1.jar",
+      "added": "2026-12-08",
       "reused": false,
       "enabled": true,
       "optional": false
