@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-08T18:59:10.751Z",
+  "updated": "2026-12-09T14:20:11.345Z",
   "launcher": {
     "version": "1.3.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.3.0/EVERDREAM-Launcher-Setup-1.3.0.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.28"
+    "version": "1.0.29"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1050,6 +1050,18 @@
       "size": 606968,
       "name": "everdream-armes-1.21.1.jar",
       "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/everdream-bourse-1.1.0.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/f9a21b1b-mods-everdream-bourse-1.1.0.jar",
+      "asset": "f9a21b1b-mods-everdream-bourse-1.1.0.jar",
+      "sha1": "f9a21b1b5bf22e7215c46fa94264abf61cc68d7b",
+      "size": 192032,
+      "name": "everdream-bourse-1.1.0.jar",
+      "added": "2026-12-09",
       "reused": false,
       "enabled": true,
       "optional": false
