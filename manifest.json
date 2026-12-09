@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-09T15:32:25.442Z",
+  "updated": "2026-12-09T18:32:46.614Z",
   "launcher": {
     "version": "1.3.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.3.0/EVERDREAM-Launcher-Setup-1.3.0.exe",
@@ -211,6 +211,18 @@
     {
       "url": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1796628872777-2562537a.png",
       "caption": "Le Théâtre des Premiers Rêveurs."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1796840995819-5c2dc29b.png",
+      "caption": "Ferme Commune (1)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1796841068703-f28b6058.png",
+      "caption": "Ferme Commune (2)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1796841109579-29859566.png",
+      "caption": "Ile Des Rêveurs."
     }
   ],
   "files": [
