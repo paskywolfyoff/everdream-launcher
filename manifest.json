@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-09T14:33:08.016Z",
+  "updated": "2026-12-09T14:43:23.729Z",
   "launcher": {
     "version": "1.3.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.3.0/EVERDREAM-Launcher-Setup-1.3.0.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.30"
+    "version": "1.0.31"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1074,6 +1074,18 @@
       "size": 770760,
       "name": "everdream-djset-1.21.1-2.14.2.jar",
       "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/everdream-economie-1.6.0.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/84632031-mods-everdream-economie-1.6.0.jar",
+      "asset": "84632031-mods-everdream-economie-1.6.0.jar",
+      "sha1": "84632031ec4271f04e8ba0fb455236fc05ec7d43",
+      "size": 1402995,
+      "name": "everdream-economie-1.6.0.jar",
+      "added": "2026-12-09",
       "reused": false,
       "enabled": true,
       "optional": false
