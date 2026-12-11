@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-11T15:10:13.658Z",
+  "updated": "2026-12-11T15:22:43.149Z",
   "launcher": {
     "version": "1.3.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.3.0/EVERDREAM-Launcher-Setup-1.3.0.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.35"
+    "version": "1.0.36"
   },
   "server": {
     "name": "EVERDREAM",
@@ -2627,24 +2627,24 @@
       "optional": false
     },
     {
-      "path": "mods/sophisticatedbackpacks-1.21.1-3.26.26.2281.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/55d1cf62-mods-sophisticatedbackpacks-1.21.1-3.26.26.2281.jar",
-      "asset": "55d1cf62-mods-sophisticatedbackpacks-1.21.1-3.26.26.2281.jar",
-      "sha1": "55d1cf62609517791419340b80acde9a27348fb0",
-      "size": 1377935,
-      "name": "sophisticatedbackpacks-1.21.1-3.26.26.2281.jar",
+      "path": "mods/sophisticatedbackpacks-1.21.1-3.26.24.2269.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/d3382e0f-mods-sophisticatedbackpacks-1.21.1-3.26.24.2269.jar",
+      "asset": "d3382e0f-mods-sophisticatedbackpacks-1.21.1-3.26.24.2269.jar",
+      "sha1": "d3382e0fc287858d5485cc01875e8fa98fae6c6a",
+      "size": 1375359,
+      "name": "sophisticatedbackpacks-1.21.1-3.26.24.2269.jar",
       "added": "2026-12-11",
       "reused": false,
       "enabled": true,
       "optional": false
     },
     {
-      "path": "mods/sophisticatedcore-1.21.1-1.5.49.2524.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/a5797277-mods-sophisticatedcore-1.21.1-1.5.49.2524.jar",
-      "asset": "a5797277-mods-sophisticatedcore-1.21.1-1.5.49.2524.jar",
-      "sha1": "a5797277d2a948d8f05bb5848b896fbc266cb7aa",
-      "size": 1882482,
-      "name": "sophisticatedcore-1.21.1-1.5.49.2524.jar",
+      "path": "mods/sophisticatedcore-1.21.1-1.5.45.2513.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/61b20d17-mods-sophisticatedcore-1.21.1-1.5.45.2513.jar",
+      "asset": "61b20d17-mods-sophisticatedcore-1.21.1-1.5.45.2513.jar",
+      "sha1": "61b20d1726fea9d85d6804921ef73888a965ae5a",
+      "size": 1881268,
+      "name": "sophisticatedcore-1.21.1-1.5.45.2513.jar",
       "added": "2026-12-11",
       "reused": false,
       "enabled": true,
@@ -2652,10 +2652,10 @@
     },
     {
       "path": "mods/sophisticatedstorage-1.21.1-1.6.27.2261.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/5b51cf3b-mods-sophisticatedstorage-1.21.1-1.6.27.2261.jar",
-      "asset": "5b51cf3b-mods-sophisticatedstorage-1.21.1-1.6.27.2261.jar",
-      "sha1": "5b51cf3b167466bf1a072de7ca68b7058e37c247",
-      "size": 2118810,
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/8480d2cd-mods-sophisticatedstorage-1.21.1-1.6.27.2261.jar",
+      "asset": "8480d2cd-mods-sophisticatedstorage-1.21.1-1.6.27.2261.jar",
+      "sha1": "8480d2cddc87c0e753c7e1b3dc29aeb3db279554",
+      "size": 2118811,
       "name": "sophisticatedstorage-1.21.1-1.6.27.2261.jar",
       "added": "2026-12-11",
       "reused": false,
