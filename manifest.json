@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-11T15:06:17.419Z",
+  "updated": "2026-12-11T15:10:13.658Z",
   "launcher": {
     "version": "1.3.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.3.0/EVERDREAM-Launcher-Setup-1.3.0.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.34"
+    "version": "1.0.35"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1926,6 +1926,18 @@
       "size": 572870,
       "name": "mcw-trapdoors-1.1.5-mc1.21.1neoforge.jar",
       "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/8ea0f578-mods-mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
+      "asset": "8ea0f578-mods-mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
+      "sha1": "8ea0f578e4554ac5283ad33accfe0eb145a4e910",
+      "size": 347845,
+      "name": "mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
+      "added": "2026-12-11",
       "reused": false,
       "enabled": true,
       "optional": false
