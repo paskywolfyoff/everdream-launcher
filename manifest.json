@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-14T18:32:46.345Z",
+  "updated": "2026-12-14T19:49:49.731Z",
   "launcher": {
     "version": "1.3.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.3.0/EVERDREAM-Launcher-Setup-1.3.0.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.40"
+    "version": "1.0.41"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1314,6 +1314,18 @@
       "size": 522086,
       "name": "FazRoleplayClothes-Neo1.21.1-1.6.1.jar",
       "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/Female-Gender-Mod-neoforge-1.21-3.2.2.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/f2e4027d-mods-Female-Gender-Mod-neoforge-1.21-3.2.2.jar",
+      "asset": "f2e4027d-mods-Female-Gender-Mod-neoforge-1.21-3.2.2.jar",
+      "sha1": "f2e4027d0943c04700173a97c88aaebb1f1777ad",
+      "size": 835948,
+      "name": "Female-Gender-Mod-neoforge-1.21-3.2.2.jar",
+      "added": "2026-12-14",
       "reused": false,
       "enabled": true,
       "optional": false
