@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-14T16:44:58.034Z",
+  "updated": "2026-12-14T18:32:46.345Z",
   "launcher": {
     "version": "1.3.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.3.0/EVERDREAM-Launcher-Setup-1.3.0.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.39"
+    "version": "1.0.40"
   },
   "server": {
     "name": "EVERDREAM",
@@ -2723,18 +2723,6 @@
       "optional": false
     },
     {
-      "path": "mods/steven_mod_api-1.2.1.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/8e61db64-mods-steven_mod_api-1.2.1.jar",
-      "asset": "8e61db64-mods-steven_mod_api-1.2.1.jar",
-      "sha1": "8e61db6487bc9aff4b74f2060b63dd049bf93374",
-      "size": 143625,
-      "name": "steven_mod_api-1.2.1.jar",
-      "added": "2026-12-14",
-      "reused": false,
-      "enabled": true,
-      "optional": false
-    },
-    {
       "path": "mods/StorageDrawers-neoforge-1.21.1-13.11.4.jar",
       "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/5347db4d-mods-StorageDrawers-neoforge-1.21.1-13.11.4.jar",
       "asset": "5347db4d-mods-StorageDrawers-neoforge-1.21.1-13.11.4.jar",
@@ -2814,30 +2802,6 @@
       "size": 114727,
       "name": "TerraBlender-neoforge-1.21.1-4.1.0.0.jar",
       "added": "2026-12-02",
-      "reused": false,
-      "enabled": true,
-      "optional": false
-    },
-    {
-      "path": "mods/tlm_wandering_maid-1.1.8.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/701f8762-mods-tlm_wandering_maid-1.1.8.jar",
-      "asset": "701f8762-mods-tlm_wandering_maid-1.1.8.jar",
-      "sha1": "701f87629f9bb49320452543b6dd60d8bc07d813",
-      "size": 135933,
-      "name": "tlm_wandering_maid-1.1.8.jar",
-      "added": "2026-12-14",
-      "reused": false,
-      "enabled": true,
-      "optional": false
-    },
-    {
-      "path": "mods/touhoulittlemaid-1.5.4-neoforge-mc1.21.1.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/65062660-mods-touhoulittlemaid-1.5.4-neoforge-mc1.21.1.jar",
-      "asset": "65062660-mods-touhoulittlemaid-1.5.4-neoforge-mc1.21.1.jar",
-      "sha1": "650626608bde616f0dd6785fee057bc07362b28f",
-      "size": 24433451,
-      "name": "touhoulittlemaid-1.5.4-neoforge-mc1.21.1.jar",
-      "added": "2026-12-14",
       "reused": false,
       "enabled": true,
       "optional": false
