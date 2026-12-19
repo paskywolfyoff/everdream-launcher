@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-14T19:50:25.697Z",
+  "updated": "2026-12-19T22:12:53.567Z",
   "launcher": {
     "version": "1.3.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.3.0/EVERDREAM-Launcher-Setup-1.3.0.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.41"
+    "version": "1.0.42"
   },
   "server": {
     "name": "EVERDREAM",
@@ -743,13 +743,13 @@
       "optional": false
     },
     {
-      "path": "mods/CreativeCore_NEOFORGE_v2.13.52_mc1.21.1.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/1a8b2594-mods-CreativeCore_NEOFORGE_v2.13.52_mc1.21.1.jar",
-      "asset": "1a8b2594-mods-CreativeCore_NEOFORGE_v2.13.52_mc1.21.1.jar",
-      "sha1": "1a8b2594b4d88920c6017f7f1f2cd7120ba1937d",
-      "size": 1236541,
-      "name": "CreativeCore_NEOFORGE_v2.13.52_mc1.21.1.jar",
-      "added": "2026-12-01",
+      "path": "mods/CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/52d236cd-mods-CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar",
+      "asset": "52d236cd-mods-CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar",
+      "sha1": "52d236cd4c7756544578e1a1e439f088a0d3837c",
+      "size": 1240330,
+      "name": "CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar",
+      "added": "2026-12-19",
       "reused": false,
       "enabled": true,
       "optional": false
@@ -1739,13 +1739,13 @@
       "optional": false
     },
     {
-      "path": "mods/LittleFrames_NEOFORGE_v1.4.8_mc1.21.1.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/d612f8b7-mods-LittleFrames_NEOFORGE_v1.4.8_mc1.21.1.jar",
-      "asset": "d612f8b7-mods-LittleFrames_NEOFORGE_v1.4.8_mc1.21.1.jar",
-      "sha1": "d612f8b7a51cf132a8a095ee8b0781c998bb20a3",
-      "size": 73871,
-      "name": "LittleFrames_NEOFORGE_v1.4.8_mc1.21.1.jar",
-      "added": "2026-12-01",
+      "path": "mods/LittleFrames_NEOFORGE_v1.5.0_mc1.21.1.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/57ef641c-mods-LittleFrames_NEOFORGE_v1.5.0_mc1.21.1.jar",
+      "asset": "57ef641c-mods-LittleFrames_NEOFORGE_v1.5.0_mc1.21.1.jar",
+      "sha1": "57ef641c60d748721cfafa587caba2830191340f",
+      "size": 70408,
+      "name": "LittleFrames_NEOFORGE_v1.5.0_mc1.21.1.jar",
+      "added": "2026-12-19",
       "reused": false,
       "enabled": true,
       "optional": false
@@ -2855,49 +2855,37 @@
       "optional": false
     },
     {
-      "path": "mods/waterframes-NEOFORGE-mc1.21.1-v2.1.23-everdream.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/f6248442-mods-waterframes-NEOFORGE-mc1.21.1-v2.1.23-everdream.jar",
-      "asset": "f6248442-mods-waterframes-NEOFORGE-mc1.21.1-v2.1.23-everdream.jar",
-      "sha1": "f62484427282f4ea72894fef7894cc79d0c67741",
-      "size": 261382,
-      "name": "waterframes-NEOFORGE-mc1.21.1-v2.1.23-everdream.jar",
-      "added": "2026-12-01",
+      "path": "mods/waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/6176c259-mods-waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2.jar",
+      "asset": "6176c259-mods-waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2.jar",
+      "sha1": "6176c25900fe60afefce0a64d93b463e77b40481",
+      "size": 570318,
+      "name": "waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2.jar",
+      "added": "2026-12-19",
       "reused": false,
       "enabled": true,
       "optional": false
     },
     {
-      "path": "mods/watermedia_youtube_plugin-2.1.2.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/1f4d208e-mods-watermedia_youtube_plugin-2.1.2.jar",
-      "asset": "1f4d208e-mods-watermedia_youtube_plugin-2.1.2.jar",
-      "sha1": "1f4d208ed9292189dd99147a9dae7c1d4bc95ad5",
-      "size": 3830072,
-      "name": "watermedia_youtube_plugin-2.1.2.jar",
-      "added": "2026-12-01",
+      "path": "mods/watermedia_binaries-3.0.4.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/351b4a0a-mods-watermedia_binaries-3.0.4.jar",
+      "asset": "351b4a0a-mods-watermedia_binaries-3.0.4.jar",
+      "sha1": "351b4a0af4f304da9607ad8fa8a1421dd6047536",
+      "size": 152516392,
+      "name": "watermedia_binaries-3.0.4.jar",
+      "added": "2026-12-19",
       "reused": false,
       "enabled": true,
       "optional": false
     },
     {
-      "path": "mods/watermedia-2.1.37.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/4a91d20d-mods-watermedia-2.1.37.jar",
-      "asset": "4a91d20d-mods-watermedia-2.1.37.jar",
-      "sha1": "4a91d20d9a3aa8d66e01f7962d77c974ad538f4f",
-      "size": 37046674,
-      "name": "watermedia-2.1.37.jar",
-      "added": "2026-12-01",
-      "reused": false,
-      "enabled": true,
-      "optional": false
-    },
-    {
-      "path": "mods/watervision-NF-mc1.21.1-v0.1.0-alpha.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/3fc5620a-mods-watervision-NF-mc1.21.1-v0.1.0-alpha.jar",
-      "asset": "3fc5620a-mods-watervision-NF-mc1.21.1-v0.1.0-alpha.jar",
-      "sha1": "3fc5620a518583b8a7ea293a6d79584861e75335",
-      "size": 78233,
-      "name": "watervision-NF-mc1.21.1-v0.1.0-alpha.jar",
-      "added": "2026-12-01",
+      "path": "mods/watermedia-3.0.4.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/0103c0d7-mods-watermedia-3.0.4.jar",
+      "asset": "0103c0d7-mods-watermedia-3.0.4.jar",
+      "sha1": "0103c0d7e272b733026d44be0a43e4d8f2d8dc27",
+      "size": 3481766,
+      "name": "watermedia-3.0.4.jar",
+      "added": "2026-12-19",
       "reused": false,
       "enabled": true,
       "optional": false
