@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-22T12:41:21.238Z",
+  "updated": "2026-12-22T12:42:33.179Z",
   "launcher": {
     "version": "1.3.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.3.0/EVERDREAM-Launcher-Setup-1.3.0.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.43"
+    "version": "1.0.44"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1818,6 +1818,18 @@
       "size": 1233398,
       "name": "magic_vibe_decorations-4.0.0-neoforge-1.21.1.jar",
       "added": "2026-12-03",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/mccoasters-1.10.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/fa4a9733-mods-mccoasters-1.10.jar",
+      "asset": "fa4a9733-mods-mccoasters-1.10.jar",
+      "sha1": "fa4a9733cf770fff6f4d4b5c4b0f4377f32ff5c6",
+      "size": 3781291,
+      "name": "mccoasters-1.10.jar",
+      "added": "2026-12-22",
       "reused": false,
       "enabled": true,
       "optional": false
