@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-23T19:44:23.670Z",
+  "updated": "2026-12-23T19:48:51.493Z",
   "launcher": {
     "version": "1.3.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.3.0/EVERDREAM-Launcher-Setup-1.3.0.exe",
@@ -183,6 +183,13 @@
     "shadersGuide": "1. Télécharge un shader compatible avec NeoForge 1.21.1 (par exemple Complementary Shaders, BSL ou Sildur's).\n2. Clique sur « Ouvrir » dans « Shaders » ci-dessus.\n3. Glisse le fichier .zip du shader dedans.\n4. Lance Minecraft, puis Options > Options vidéo > Shaders, et choisis ton shader.\nIl faut aussi le mod Iris (ou Oculus) dans le modpack."
   },
   "news": [
+    {
+      "id": "n1798055329065",
+      "title": "🌟 ONIRI REJOINT EVERDREAM !",
+      "text": "Une nouvelle petite étoile fait son apparition dans notre univers !\n\nFaites connaissance avec Oniri, notre toute nouvelle mascotte officielle ! \n\nPetite créature venue de la Mer des Songes, curieuse, affectueuse et parfois un peu maladroite.\n\n Vous pourrez bientôt le croiser dans EverDream, mais petite précision : Oniri sera le compagnon personnel de Pasky et restera exclusivement à ses côtés !\n\nIl sera là pour l'accompagner dans ses aventures et accueillir les rêveurs à sa manière.\n\nBienvenue dans l'aventure, Oniri !",
+      "date": "2026-12-22",
+      "image": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1798055320005-98cc9c8a.png"
+    },
     {
       "id": "n1796449346852",
       "title": "Ouverture du serveur !",
