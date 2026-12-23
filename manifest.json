@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-23T19:49:23.398Z",
+  "updated": "2026-12-23T19:51:22.762Z",
   "launcher": {
     "version": "1.3.0",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.3.0/EVERDREAM-Launcher-Setup-1.3.0.exe",
@@ -193,7 +193,7 @@
     {
       "id": "n1798055329065",
       "title": "🌟 ONIRI REJOINT EVERDREAM !",
-      "text": "Une nouvelle petite étoile fait son apparition dans notre univers !\n\nFaites connaissance avec Oniri, notre toute nouvelle mascotte officielle ! \n\nPetite créature venue de la Mer des Songes, curieuse, affectueuse et parfois un peu maladroite.\n\n Vous pourrez bientôt le croiser dans EverDream, mais petite précision : Oniri sera le compagnon personnel de Pasky et restera exclusivement à ses côtés !\n\nIl sera là pour l'accompagner dans ses aventures et accueillir les rêveurs à sa manière.\n\nBienvenue dans l'aventure, Oniri !",
+      "text": "Une nouvelle petite étoile fait son apparition dans notre univers !\n\nFaites connaissance avec Oniri, notre toute nouvelle mascotte officielle ! \n\nPetite créature venue de la Mer des Songes, curieuse, affectueuse et parfois un peu maladroite.\n\n Vous pourrez bientôt le croiser dans EverDream, mais petite précision : Oniri sera le compagnon personnel de Pasky et restera exclusivement à ses côtés !\n\nIl sera là pour l'accompagner dans ses aventures et accueillir les rêveurs à sa manière.\n\nBienvenue dans l'aventure, Oniri ! \n(Merci Oksana d'avoir illustrer Oniri !)",
       "date": "2026-12-22",
       "image": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1798055320005-98cc9c8a.png"
     }
