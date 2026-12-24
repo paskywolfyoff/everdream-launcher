@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-23T22:10:56.273Z",
+  "updated": "2026-12-24T21:29:34.264Z",
   "launcher": {
     "version": "1.4.4",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.4/EVERDREAM-Launcher-Setup-1.4.4.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.45"
+    "version": "1.0.46"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1134,13 +1134,13 @@
       "optional": false
     },
     {
-      "path": "mods/everdream-op-1.2.0.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/12c0e2cf-mods-everdream-op-1.2.0.jar",
-      "asset": "12c0e2cf-mods-everdream-op-1.2.0.jar",
-      "sha1": "12c0e2cf261c6fc61b71b32b412ec053e8031609",
-      "size": 803518,
-      "name": "everdream-op-1.2.0.jar",
-      "added": "2026-12-23",
+      "path": "mods/everdream-op-1.3.0.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/64d5c39c-mods-everdream-op-1.3.0.jar",
+      "asset": "64d5c39c-mods-everdream-op-1.3.0.jar",
+      "sha1": "64d5c39c8d6d6aab3c040922d5a20b3eca8922b5",
+      "size": 2212926,
+      "name": "everdream-op-1.3.0.jar",
+      "added": "2026-12-24",
       "reused": false,
       "enabled": true,
       "optional": false
@@ -1153,6 +1153,18 @@
       "size": 3484,
       "name": "everdream-owofix-1.0.0.jar",
       "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/everdream-pets-1.1.1.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/0aa46560-mods-everdream-pets-1.1.1.jar",
+      "asset": "0aa46560-mods-everdream-pets-1.1.1.jar",
+      "sha1": "0aa46560c42142daa0b8e3ac03306a385efe77ed",
+      "size": 874927,
+      "name": "everdream-pets-1.1.1.jar",
+      "added": "2026-12-24",
       "reused": false,
       "enabled": true,
       "optional": false
