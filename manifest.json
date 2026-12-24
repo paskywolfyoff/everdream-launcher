@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-24T22:07:53.100Z",
+  "updated": "2026-12-24T23:27:28.730Z",
   "launcher": {
     "version": "1.4.4",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.4/EVERDREAM-Launcher-Setup-1.4.4.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.47"
+    "version": "1.0.48"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1134,12 +1134,12 @@
       "optional": false
     },
     {
-      "path": "mods/everdream-op-1.3.1.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/09199475-mods-everdream-op-1.3.1.jar",
-      "asset": "09199475-mods-everdream-op-1.3.1.jar",
-      "sha1": "09199475461b3af16247ac09b316ec501a0bfdf2",
-      "size": 2215624,
-      "name": "everdream-op-1.3.1.jar",
+      "path": "mods/everdream-op-1.3.2.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/bef7684a-mods-everdream-op-1.3.2.jar",
+      "asset": "bef7684a-mods-everdream-op-1.3.2.jar",
+      "sha1": "bef7684ae2ad8c287abc1187b68d2222daadc0a5",
+      "size": 2217321,
+      "name": "everdream-op-1.3.2.jar",
       "added": "2026-12-24",
       "reused": false,
       "enabled": true,
