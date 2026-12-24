@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-24T22:03:10.155Z",
+  "updated": "2026-12-24T22:06:38.837Z",
   "launcher": {
     "version": "1.4.4",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.4/EVERDREAM-Launcher-Setup-1.4.4.exe",
@@ -39,7 +39,7 @@
   },
   "theme": {
     "logo": "",
-    "background": "",
+    "background": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1798149994092-029d8796.png",
     "music": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1796304521029-2372a226.mp3",
     "icon": "",
     "accent": "#ffd98a",
