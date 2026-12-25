@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-24T23:29:20.109Z",
+  "updated": "2026-12-25T23:06:51.688Z",
   "launcher": {
     "version": "1.4.4",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.4/EVERDREAM-Launcher-Setup-1.4.4.exe",
@@ -196,6 +196,13 @@
       "text": "Une nouvelle petite étoile fait son apparition dans notre univers !\n\nFaites connaissance avec Oniri, notre toute nouvelle mascotte officielle ! \n\nPetite créature venue de la Mer des Songes, curieuse, affectueuse et parfois un peu maladroite.\n\n Vous pourrez bientôt le croiser dans EverDream, mais petite précision : Oniri sera le compagnon personnel de Pasky et restera exclusivement à ses côtés !\n\nIl sera là pour l'accompagner dans ses aventures et accueillir les rêveurs à sa manière.\n\nBienvenue dans l'aventure, Oniri ! \n(Merci Oksana d'avoir illustrer Oniri !)",
       "date": "2026-12-23",
       "image": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1798055320005-98cc9c8a.png"
+    },
+    {
+      "id": "n1798240005835",
+      "title": "EVERDREAM a son propre site !",
+      "text": "EVERDREAM a maintenant son propre site web, pour tout retrouver au même endroit !\n\n🌙 Vous êtes nouveau ? Faites le quiz pour découvrir quel rêveur vous êtes.\n📖 Feuilletez le livre pour découvrir l'univers du serveur.\n🎨 Admirez les images et les œuvres de la communauté.\n💭 Laissez un message sur le mur des rêves : l'équipe le relit, puis il s'affiche pour tout le monde.\n💙 Et rencontrez Oniri, notre mascotte ! Cliquez sur lui pour jouer ou lui poser une question. (Il est seulement sur le site, pas encore en jeu.)\n\nUne idée ou un bug ? Dites-le-nous sur le Discord. Bonne visite à tous !\n\nhttps://everdream.strator.gg",
+      "date": "2026-12-25",
+      "image": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1798239969694-9445fbc4.png"
     }
   ],
   "gallery": [
