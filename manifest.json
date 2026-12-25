@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated": "2026-12-25T23:08:05.674Z",
+  "updated": "2026-12-25T23:12:33.599Z",
   "launcher": {
-    "version": "1.4.4",
-    "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.4/EVERDREAM-Launcher-Setup-1.4.4.exe",
-    "sha1": "3787263b54e0212840448dcf0d7d1b7b96ff2281",
+    "version": "1.4.6",
+    "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.6/EVERDREAM-Launcher-Setup-1.4.6.exe",
+    "sha1": "946024edc9b69d7a7bdd6d3275f863d1b0f50473",
     "notes": "",
     "studioVersion": "1.3.0",
     "studioInstaller": "prive",
