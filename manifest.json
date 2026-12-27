@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-27T02:00:12.349Z",
+  "updated": "2026-12-27T14:56:46.183Z",
   "launcher": {
     "version": "1.4.6",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.6/EVERDREAM-Launcher-Setup-1.4.6.exe",
@@ -184,6 +184,13 @@
   },
   "news": [
     {
+      "id": "n1798383402968",
+      "title": "🚇 Le métro débarque sur EVERDREAM !",
+      "text": "🐺 Montez à bord, c'est Oniri qui conduit ! Fini les longues marches : vous montez, vous vous installez et vous profitez du voyage.\n\nEt franchement, il est trop chouette ! 🤩 C'est rapide, c'est fun, on s'y sent bien, et le trajet vaut vraiment le détour. On ne vous en dit pas plus : venez voir par vous-mêmes ! 🤫\n\n📍 3 arrêts sont ouverts pour le moment :\n✨ StarDust Station : en face de la serre aux papillons, dans le quartier le plus festif de la ville\n🌸 Station Bloom : au milieu du centre-ville, près du petit parc et du grand parc central\n🌙 Station Lunéa : au bout du quartier résidentiel, près du cinéma extérieur\n\nParfait pour visiter la ville, retrouver des amis ou lancer une scène RP entre deux stations ! Bon voyage ! 💜",
+      "date": "2026-12-27",
+      "image": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1798383395482-59e8245b.png"
+    },
+    {
       "id": "n1798240005835",
       "title": "EVERDREAM a son propre site !",
       "text": "EVERDREAM a maintenant son propre site web, pour tout retrouver au même endroit !\n\n🌙 Vous êtes nouveau ? Faites le quiz pour découvrir quel rêveur vous êtes.\n📖 Feuilletez le livre pour découvrir l'univers du serveur.\n🎨 Admirez les images et les œuvres de la communauté.\n💭 Laissez un message sur le mur des rêves : l'équipe le relit, puis il s'affiche pour tout le monde.\n💙 Et rencontrez Oniri, notre mascotte ! Cliquez sur lui pour jouer ou lui poser une question. (Il est seulement sur le site, pas encore en jeu.)\n\nUne idée ou un bug ? Dites-le-nous sur le Discord. Bonne visite à tous !\n\nhttps://everdream.strator.gg",
@@ -199,10 +206,10 @@
     },
     {
       "id": "n1796449346852",
-      "title": "Ouverture du serveur !",
-      "text": "Ça y est, le grand jour est arrivé : EVERDREAM ouvre officiellement ses portes aujourd'hui ! 🌙✨\n\nAprès des semaines de préparation, le serveur est enfin prêt à vous accueillir. Tout est déjà installé et à jour, tu n'as rien d'autre à faire.\n\nLe serveur va continuer d'évoluer grâce à VOUS : vos idées et vos retours comptent. Passe sur le Discord pour proposer, signaler un souci ou simplement trouver ta team.\n\nMerci à tous ceux qui nous ont suivis jusqu'ici ❤️\nOn se retrouve en jeu. Bienvenue sur EVERDREAM !",
-      "date": "2026-12-05",
-      "image": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1796450255730-a75c0bb4.png"
+      "title": "EVERDREAM a son propre site !",
+      "text": "EVERDREAM a maintenant son propre site web, pour tout retrouver au même endroit !\n\n🌙 Vous êtes nouveau ? Faites le quiz pour découvrir quel rêveur vous êtes.\n📖 Feuilletez le livre pour découvrir l'univers du serveur.\n🎨 Admirez les images et les œuvres de la communauté.\n💭 Laissez un message sur le mur des rêves : l'équipe le relit, puis il s'affiche pour tout le monde.\n💙 Et rencontrez Oniri, notre mascotte ! Cliquez sur lui pour jouer ou lui poser une question. (Il est seulement sur le site, pas encore en jeu.)\n\nUne idée ou un bug ? Dites-le-nous sur le Discord. Bonne visite à tous !\n\nhttps://everdream.strator.gg",
+      "date": "2026-12-25",
+      "image": "https://raw.githubusercontent.com/paskywolfyoff/everdream-launcher/main/images/1798239969694-9445fbc4.png"
     }
   ],
   "gallery": [
