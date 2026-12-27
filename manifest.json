@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-27T16:03:33.639Z",
+  "updated": "2026-12-27T17:43:57.213Z",
   "launcher": {
     "version": "1.4.6",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.6/EVERDREAM-Launcher-Setup-1.4.6.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.49"
+    "version": "1.0.50"
   },
   "server": {
     "name": "EVERDREAM",
@@ -2031,6 +2031,18 @@
       "size": 347845,
       "name": "mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
       "added": "2026-12-11",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/minevegas-casino-neoforge-1.21.1-1.1.2-edora-caisse.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/e60f7841-mods-minevegas-casino-neoforge-1.21.1-1.1.2-edora-caisse.jar",
+      "asset": "e60f7841-mods-minevegas-casino-neoforge-1.21.1-1.1.2-edora-caisse.jar",
+      "sha1": "e60f784184b0bcb006256a6cba1167aa70ea7627",
+      "size": 27362099,
+      "name": "minevegas-casino-neoforge-1.21.1-1.1.2-edora-caisse.jar",
+      "added": "2026-12-27",
       "reused": false,
       "enabled": true,
       "optional": false
