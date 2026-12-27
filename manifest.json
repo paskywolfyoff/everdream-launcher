@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-26T21:14:04.111Z",
+  "updated": "2026-12-27T01:59:27.871Z",
   "launcher": {
     "version": "1.4.6",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.6/EVERDREAM-Launcher-Setup-1.4.6.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.48"
+    "version": "1.0.49"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1136,6 +1136,18 @@
       "size": 6841952,
       "name": "everdream-intro-1.3.1.jar",
       "added": "2026-12-08",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/everdream-metro-1.2.0.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/be01135b-mods-everdream-metro-1.2.0.jar",
+      "asset": "be01135b-mods-everdream-metro-1.2.0.jar",
+      "sha1": "be01135b19167a59d867d9b3a8ed5e4c0c35b242",
+      "size": 9697079,
+      "name": "everdream-metro-1.2.0.jar",
+      "added": "2026-12-27",
       "reused": false,
       "enabled": true,
       "optional": false
