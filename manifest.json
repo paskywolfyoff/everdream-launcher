@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-27T19:13:26.950Z",
+  "updated": "2026-12-28T17:36:31.548Z",
   "launcher": {
     "version": "1.4.6",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.6/EVERDREAM-Launcher-Setup-1.4.6.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.51"
+    "version": "1.0.52"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1148,13 +1148,13 @@
       "optional": false
     },
     {
-      "path": "mods/everdream-metro-1.2.0.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/be01135b-mods-everdream-metro-1.2.0.jar",
-      "asset": "be01135b-mods-everdream-metro-1.2.0.jar",
-      "sha1": "be01135b19167a59d867d9b3a8ed5e4c0c35b242",
-      "size": 9697079,
-      "name": "everdream-metro-1.2.0.jar",
-      "added": "2026-12-27",
+      "path": "mods/everdream-metro-1.3.2.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/85d931b7-mods-everdream-metro-1.3.2.jar",
+      "asset": "85d931b7-mods-everdream-metro-1.3.2.jar",
+      "sha1": "85d931b7df3e8c3e5894c17c6e9fabb01b220a65",
+      "size": 12944545,
+      "name": "everdream-metro-1.3.2.jar",
+      "added": "2026-12-28",
       "reused": false,
       "enabled": true,
       "optional": false
@@ -2811,6 +2811,18 @@
       "size": 521177,
       "name": "SpiderOverhaul-0.0.6-NeoForge-v1.21.jar",
       "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/starnbite-1.1.1.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/30aaf25b-mods-starnbite-1.1.1.jar",
+      "asset": "30aaf25b-mods-starnbite-1.1.1.jar",
+      "sha1": "30aaf25be38b0e69e57be7acacec84292f31c792",
+      "size": 46236396,
+      "name": "starnbite-1.1.1.jar",
+      "added": "2026-12-28",
       "reused": false,
       "enabled": true,
       "optional": false
