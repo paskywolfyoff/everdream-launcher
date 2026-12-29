@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-28T17:39:08.507Z",
+  "updated": "2026-12-29T01:49:05.798Z",
   "launcher": {
     "version": "1.4.6",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.6/EVERDREAM-Launcher-Setup-1.4.6.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.52"
+    "version": "1.0.53"
   },
   "server": {
     "name": "EVERDREAM",
@@ -2816,13 +2816,13 @@
       "optional": false
     },
     {
-      "path": "mods/starnbite-1.1.1.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/30aaf25b-mods-starnbite-1.1.1.jar",
-      "asset": "30aaf25b-mods-starnbite-1.1.1.jar",
-      "sha1": "30aaf25be38b0e69e57be7acacec84292f31c792",
-      "size": 46236396,
-      "name": "starnbite-1.1.1.jar",
-      "added": "2026-12-28",
+      "path": "mods/starnbite-1.1.2.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/a1ac9a99-mods-starnbite-1.1.2.jar",
+      "asset": "a1ac9a99-mods-starnbite-1.1.2.jar",
+      "sha1": "a1ac9a99c75d2b46cb391bdf03c9005e004f748a",
+      "size": 26176577,
+      "name": "starnbite-1.1.2.jar",
+      "added": "2026-12-29",
       "reused": false,
       "enabled": true,
       "optional": false
