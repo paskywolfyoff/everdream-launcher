@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-29T01:49:05.798Z",
+  "updated": "2026-12-29T04:28:48.679Z",
   "launcher": {
     "version": "1.4.6",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.6/EVERDREAM-Launcher-Setup-1.4.6.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.53"
+    "version": "1.0.54"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1047,6 +1047,18 @@
       "size": 746263,
       "name": "EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar",
       "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/everdream_fluide-1.0.0.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/23c93141-mods-everdream_fluide-1.0.0.jar",
+      "asset": "23c93141-mods-everdream_fluide-1.0.0.jar",
+      "sha1": "23c9314155e84b3d5497ab7a9bd0410433ff268d",
+      "size": 59043,
+      "name": "everdream_fluide-1.0.0.jar",
+      "added": "2026-12-29",
       "reused": false,
       "enabled": true,
       "optional": false
