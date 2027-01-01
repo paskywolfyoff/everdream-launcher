@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-29T14:00:39.953Z",
+  "updated": "2027-01-01T23:56:58.195Z",
   "launcher": {
     "version": "1.4.6",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.6/EVERDREAM-Launcher-Setup-1.4.6.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.55"
+    "version": "1.0.56"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1052,13 +1052,13 @@
       "optional": false
     },
     {
-      "path": "mods/everdream_fluide-1.0.0.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/23c93141-mods-everdream_fluide-1.0.0.jar",
-      "asset": "23c93141-mods-everdream_fluide-1.0.0.jar",
-      "sha1": "23c9314155e84b3d5497ab7a9bd0410433ff268d",
-      "size": 59043,
-      "name": "everdream_fluide-1.0.0.jar",
-      "added": "2026-12-29",
+      "path": "mods/everdream_fluide-1.1.0.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/b80d3387-mods-everdream_fluide-1.1.0.jar",
+      "asset": "b80d3387-mods-everdream_fluide-1.1.0.jar",
+      "sha1": "b80d33878cef318b1983fa40d8f8e9cc22d539dd",
+      "size": 87434,
+      "name": "everdream_fluide-1.1.0.jar",
+      "added": "2027-01-01",
       "reused": false,
       "enabled": true,
       "optional": false
@@ -1095,6 +1095,18 @@
       "size": 606968,
       "name": "everdream-armes-1.21.1.jar",
       "added": "2026-12-01",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/everdream-bowling-1.3.0.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/8523a363-mods-everdream-bowling-1.3.0.jar",
+      "asset": "8523a363-mods-everdream-bowling-1.3.0.jar",
+      "sha1": "8523a3638ceb5735217fde7c408b5937b5f82457",
+      "size": 67997907,
+      "name": "everdream-bowling-1.3.0.jar",
+      "added": "2027-01-01",
       "reused": false,
       "enabled": true,
       "optional": false
@@ -1160,13 +1172,13 @@
       "optional": false
     },
     {
-      "path": "mods/everdream-metro-1.3.2.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/85d931b7-mods-everdream-metro-1.3.2.jar",
-      "asset": "85d931b7-mods-everdream-metro-1.3.2.jar",
-      "sha1": "85d931b7df3e8c3e5894c17c6e9fabb01b220a65",
-      "size": 12944545,
-      "name": "everdream-metro-1.3.2.jar",
-      "added": "2026-12-28",
+      "path": "mods/everdream-metro-1.6.1.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/e1461a3d-mods-everdream-metro-1.6.1.jar",
+      "asset": "e1461a3d-mods-everdream-metro-1.6.1.jar",
+      "sha1": "e1461a3d0318b216b369804d5b47bbd30d5ca2a1",
+      "size": 16567414,
+      "name": "everdream-metro-1.6.1.jar",
+      "added": "2027-01-01",
       "reused": false,
       "enabled": true,
       "optional": false
@@ -1203,6 +1215,18 @@
       "size": 874927,
       "name": "everdream-pets-1.1.1.jar",
       "added": "2026-12-24",
+      "reused": false,
+      "enabled": true,
+      "optional": false
+    },
+    {
+      "path": "mods/everdream-telephone-1.1.0.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/9ca6d769-mods-everdream-telephone-1.1.0.jar",
+      "asset": "9ca6d769-mods-everdream-telephone-1.1.0.jar",
+      "sha1": "9ca6d769c0b25e1b664bfd88d8756ac127321177",
+      "size": 3413153,
+      "name": "everdream-telephone-1.1.0.jar",
+      "added": "2027-01-01",
       "reused": false,
       "enabled": true,
       "optional": false
@@ -2828,13 +2852,13 @@
       "optional": false
     },
     {
-      "path": "mods/starnbite-1.1.3.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/089d3bd2-mods-starnbite-1.1.3.jar",
-      "asset": "089d3bd2-mods-starnbite-1.1.3.jar",
-      "sha1": "089d3bd22abce6fa25cc1adc77d661fe5b5648e7",
-      "size": 26176762,
-      "name": "starnbite-1.1.3.jar",
-      "added": "2026-12-29",
+      "path": "mods/starnbite-1.3.1.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/5ac1955a-mods-starnbite-1.3.1.jar",
+      "asset": "5ac1955a-mods-starnbite-1.3.1.jar",
+      "sha1": "5ac1955a82430b2b8da62305cb43bcd86fbb8f97",
+      "size": 30245075,
+      "name": "starnbite-1.3.1.jar",
+      "added": "2027-01-01",
       "reused": false,
       "enabled": true,
       "optional": false
