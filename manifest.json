@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2027-01-02T00:32:36.143Z",
+  "updated": "2027-01-02T01:43:57.805Z",
   "launcher": {
     "version": "1.4.6",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.6/EVERDREAM-Launcher-Setup-1.4.6.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.57"
+    "version": "1.0.58"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1052,13 +1052,13 @@
       "optional": false
     },
     {
-      "path": "mods/everdream_fluide-1.1.0.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/b80d3387-mods-everdream_fluide-1.1.0.jar",
-      "asset": "b80d3387-mods-everdream_fluide-1.1.0.jar",
-      "sha1": "b80d33878cef318b1983fa40d8f8e9cc22d539dd",
-      "size": 87434,
-      "name": "everdream_fluide-1.1.0.jar",
-      "added": "2027-01-01",
+      "path": "mods/everdream_fluide-1.2.0.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/a6ed0177-mods-everdream_fluide-1.2.0.jar",
+      "asset": "a6ed0177-mods-everdream_fluide-1.2.0.jar",
+      "sha1": "a6ed01770637692a58863066ff530cab819c3b44",
+      "size": 93346,
+      "name": "everdream_fluide-1.2.0.jar",
+      "added": "2027-01-02",
       "reused": false,
       "enabled": true,
       "optional": false
