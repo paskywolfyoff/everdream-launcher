@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2027-01-01T23:56:58.195Z",
+  "updated": "2027-01-02T00:32:36.143Z",
   "launcher": {
     "version": "1.4.6",
     "installer": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/launcher-1.4.6/EVERDREAM-Launcher-Setup-1.4.6.exe",
@@ -13,7 +13,7 @@
     "downloadUrl": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/telecharger/EVERDREAM-Launcher.exe"
   },
   "modpack": {
-    "version": "1.0.56"
+    "version": "1.0.57"
   },
   "server": {
     "name": "EVERDREAM",
@@ -1100,13 +1100,13 @@
       "optional": false
     },
     {
-      "path": "mods/everdream-bowling-1.3.0.jar",
-      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/8523a363-mods-everdream-bowling-1.3.0.jar",
-      "asset": "8523a363-mods-everdream-bowling-1.3.0.jar",
-      "sha1": "8523a3638ceb5735217fde7c408b5937b5f82457",
-      "size": 67997907,
-      "name": "everdream-bowling-1.3.0.jar",
-      "added": "2027-01-01",
+      "path": "mods/everdream-bowling-1.3.0.1.jar",
+      "url": "https://github.com/paskywolfyoff/everdream-launcher/releases/download/fichiers/3149a8cc-mods-everdream-bowling-1.3.0.1.jar",
+      "asset": "3149a8cc-mods-everdream-bowling-1.3.0.1.jar",
+      "sha1": "3149a8cc6f5142497cde6c5ddfae62e800360027",
+      "size": 67998126,
+      "name": "everdream-bowling-1.3.0.1.jar",
+      "added": "2027-01-02",
       "reused": false,
       "enabled": true,
       "optional": false
